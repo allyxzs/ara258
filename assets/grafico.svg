@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img">
+<rect width="720" height="300" fill="#0a0a0a"/>
+<text x="28" y="42" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="bold">ARA 258 · Mural da torcida por categoria (demo)</text>
+<text x="28" y="91" fill="#f5f5f5" font-family="sans-serif" font-size="16">Festa</text>
+<rect x="180" y="72" width="380" height="26" rx="13" fill="#e11d2e"/>
+<text x="570" y="91" fill="#ffffff" font-family="sans-serif" font-size="16">2</text>
+<text x="28" y="143" fill="#f5f5f5" font-family="sans-serif" font-size="16">Respeito</text>
+<rect x="180" y="124" width="380" height="26" rx="13" fill="#f5f5f5"/>
+<text x="570" y="143" fill="#ffffff" font-family="sans-serif" font-size="16">2</text>
+<text x="28" y="195" fill="#f5f5f5" font-family="sans-serif" font-size="16">Neutra</text>
+<rect x="180" y="176" width="190" height="26" rx="13" fill="#8a8a8a"/>
+<text x="380" y="195" fill="#ffffff" font-family="sans-serif" font-size="16">1</text>
+<text x="28" y="247" fill="#f5f5f5" font-family="sans-serif" font-size="16">Atenção</text>
+<rect x="180" y="228" width="190" height="26" rx="13" fill="#ffb020"/>
+<text x="380" y="247" fill="#ffffff" font-family="sans-serif" font-size="16">1</text>
+<text x="28" y="286" fill="#ffb3ba" font-family="sans-serif" font-size="15">Índice de respeito: 83%</text>
+</svg>
